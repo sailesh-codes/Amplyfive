@@ -127,6 +127,12 @@ if (isHelp || !command) {
   console.log(colors.dim('    # Install into a custom directory'));
   console.log(`    ${colors.cyan('npx amplyfive add portfolio --agent gemini --dir ./my-skills')}`);
   console.log('');
+  const rule = '─'.repeat(66);
+  console.log(`  ${colors.blue(rule)}`);
+  console.log(`  ${colors.blue('🌐 Documentation & Source:')}`);
+  console.log(`  ${colors.blue('https://github.com/sailesh-codes')}`);
+  console.log(`  ${colors.blue(rule)}`);
+  console.log('');
   process.exit(0);
 }
 
